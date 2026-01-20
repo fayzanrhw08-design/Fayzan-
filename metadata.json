@@ -1,0 +1,7 @@
+{
+  "name": "DevCircle Fayzan",
+  "description": "A comprehensive coding community platform featuring AI-powered debugging, project showcases, tutorials, and gamified hackathon events.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
